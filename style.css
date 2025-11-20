@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Navbar css is staring from here */
+.main-container {
+    height: 100vh;
+    width: 100%;
+    background-color: #015ab8;
+    font-family: "Stack Sans Text", sans-serif
+}
+
+.navbar {
+    display: flex;
+    background-color: rgb(243, 241, 236);
+    height: 60px;
+    width: 100%;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+}
+
+.logo img {
+
+    height: 50px;
+    width: 114px;
+    margin-top: 5px;
+}
+
+.nav-list {
+
+
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 30px;
+    display: flex;
+    margin-top: 15px;
+
+
+
+
+}
+
+
+
+li>a {
+    text-decoration: none;
+    color: #020202;
+    font-weight: bold;
+
+}
+
+button {
+
+    background-color: blue;
+    border: none;
+    padding: 10px 20px;
+    border: 1px solid blue;
+    border-radius: 15px;
+   display: flex;
+
+
+}
+button a {
+
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
+/* Navbar css is End here */
